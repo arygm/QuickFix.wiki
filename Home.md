@@ -3,9 +3,8 @@
 This wiki serves as a central hub for documenting the development process of our project. It will be updated regularly with notes from meetings, progress on features, and insights into how our development process evolves over time.
 
 ## How to Maintain this Wiki
-- **Meeting Notes**: Record key discussions and decisions made during team meetings.
-- **Feature Progress**: Track the development of features, outlining milestones and any challenges faced.
-- **Development Process**: Document any changes or improvements to our workflow, tools, or practices.
+- **[Meeting Notes](https://github.com/arygm/QuickFix/wiki/Meeting-Notes)**: Record key discussions and decisions made during team meetings.
+- **Development Process**: Document any changes or improvements to our workflow, tools, practices and features.
 
 ## Pull Request Rules
 To ensure a seamless and consistent workflow, please refer to our [Pull Request Rules](link_to_pull_request_rules_page), which outline how to submit, review, and merge pull requests efficiently.
