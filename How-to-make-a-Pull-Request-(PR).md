@@ -92,3 +92,17 @@ Your PR will be automatically updated with the new changes.
 
 ### 9. PR Merged!
 Once your PR is approved, the repository maintainers will merge it into the main branch. You will receive a notification when the merge is complete.
+
+### 10. Clean Up Local Branch
+After your PR has been merged, you can clean up the local branch:
+
+```bash
+# Switch to main branch
+git checkout main
+
+# Pull the latest changes from the remote main branch
+git pull origin main
+
+# Delete your feature branch locally
+git branch -d feature-branch-name
+```
