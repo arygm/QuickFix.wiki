@@ -7,8 +7,9 @@
 #### Other talking points
 - Ramy will explore the use of the cucumber testing tool.
 - Adam will work on step 4 and 5 of the warmup and Mehdi on step 6.
+
+# Meeting of Tuesday, 13th of October 2024
 ### The following was discussed
-(13 Oct. 2024)
 - Talking about what we will changes to adapt the general design of the applcaition to the new DA. 
 - Change the images from AI generated to real image
 - Create 2 databases for the user and for the worker. Mehdi and georges will work on it this week 
