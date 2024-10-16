@@ -25,6 +25,7 @@ Backend feature development and changes, including API development, database upd
 
 #### As of 17.10.2024
 Support for profile creation is finally here! 🎉 😄 
+
 **What's next for QuickFix:**
 - Switching to worker profile and editing profile
 - Filtering worker profiles
