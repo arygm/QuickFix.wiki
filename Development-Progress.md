@@ -13,8 +13,21 @@ Any changes to the tools we use (IDEs, libraries, build systems, deployment tool
 ### Frontend Features
 Document the progress and improvements related to the frontend of the project, including UI/UX changes, new components, or performance enhancements..
 
+#### As of 17.10.2024
+The UI is currently seeing a lot of progress with snazzy animations and refined visuals 🚀 🌟. The bottom navigation bar is working as expected. 
+**What's next for QuickFix:**
+- Switching to worker profile and editing profile
+- Home screen and main app UI
+- much more 👀 
+
 ### Backend Features
 Backend feature development and changes, including API development, database updates, and server-side optimizations, should be documented here..
+
+#### As of 17.10.2024
+Support for profile creation is finally here! 🎉 😄 
+**What's next for QuickFix:**
+- Switching to worker profile and editing profile
+- Filtering worker profiles
 
 ---
 
