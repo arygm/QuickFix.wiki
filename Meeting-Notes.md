@@ -18,3 +18,9 @@
 - Figma task for MS1 has to be done (Ramy)
 - assigned the users stories that each of us will work on
 
+# Meeting of Tuesday, 17th of October 2024
+### The following was discussed
+- Completed stand-up file
+- Completed team retrospective
+- discussed small refinements to make within the project
+
