@@ -106,3 +106,52 @@ git pull origin main
 # Delete your feature branch locally
 git branch -d feature-branch-name
 ```
+### Bonus: Fixing Up Commits with git rebase -i
+
+To clean up your commit history by combining or editing commits, git rebase -i (interactive mode) is extremely helpful. Here's a step-by-step guide with a visual example:
+
+Run `git rebase -i <base-commit>`, where `<base-commit>` is the commit before the series you wish to modify:
+
+```bash
+git rebase -i HEAD~3
+```
+Your default text editor will open with a list of commits:
+
+```sql
+pick a1b2c3 Initial commit
+pick d4e5f6 Added feature X
+pick g7h8i9 Fixed typo in feature X
+```
+To merge the g7h8i9 (typo fix) into d4e5f6 (the feature commit), change `pick` to `fixup` or `f`:
+
+```sql
+pick a1b2c3 Initial commit
+pick d4e5f6 Added feature X
+fixup g7h8i9 Fixed typo in feature X
+```
+Save and close the editor. Git will reapply the commits, squashing g7h8i9 into d4e5f6.
+
+##### Note
+Git may automatically open a `Vim`, `Vi` or `Neovim` environment for you to edit your commits. Just press `I` on your keyboard to be able to edit text as you normally would and when you are done press `ESC` and write `wq` which stands for "write quit"
+
+If there are conflicts, resolve them and run:
+
+```bash
+git rebase --continue
+```
+Once done, your commit history will look like this:
+
+```sql
+a1b2c3 Initial commit
+d4e5f6 Added feature X (with typo fix included)
+```
+This way, your history remains clean and logical, with no separate "fix" commits cluttering the log.
+
+##### Note
+After doing fixing up your commits do not forget to `push` otherwise these changes will not be taken into account!
+
+More often than not it is expected to run
+```bash
+git push --force
+```
+instead of a traditional `git push`
